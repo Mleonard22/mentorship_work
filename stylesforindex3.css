@@ -8,3 +8,40 @@ div > p { /* '>' is for children (div p) would go for all of the p tags inside d
 h2 + p { /*if I did ~ both p tags would be styled*/ 
     background-color: violet;
 }
+
+
+/* Some options I can do with a background image */
+.bg-image {
+    /* Can also do a url from online for the image */
+    background-image: url(huey.jpg); 
+    height: 200px;
+    width: 50vw;
+    background-size: auto;
+    background-position: top;
+
+    /* background has a lot of options I can choose from I'll need to look them up when I use it */
+}
+
+
+/* This is for working with flexbox:  */
+
+.flexContainer {
+    background-color: aqua;
+    display: flex;
+    padding: 10px;
+    /* There is other options I can use as well with this: */
+    /* flex-direction: column; */
+
+    /* changes how the elements will appear in terms of positioning on the x axis */
+    justify-content: space-evenly;
+
+
+}
+
+.item {
+    background-color: green;
+    color: white;
+    padding: 20px;
+    margin: 4px;
+
+}

@@ -1,0 +1,10 @@
+body {
+    color: red;
+    background-color: beige;
+    transition: color 2s, back-ground 0.8s;
+}
+
+body.dark {
+    background-color:#1a202c;
+    color:antiquewhite;
+}
